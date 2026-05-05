@@ -1,0 +1,18 @@
+﻿@{
+    ViewBag.Title = "Confirm Email";
+}
+
+<h2>@ViewBag.Title.</h2>
+<div>
+    <p>
+        Thank you for confirming your email. Please @Html.ActionLink("Click here to Log in", "Login", "Account", routeValues: null, htmlAttributes: new { id = "loginLink" })
+    </p>
+    <p>
+        Potvrzení nebude fungovat, bude tedy třeba ho změnit v databázi nebo přes SMTP <br />
+        UPDATE [sy_club].[dbo].[AspNetUsers]
+        SET EmailConfirmed = 1
+        WHERE EmailConfirmed = 0; <br />
+
+        Zde jsem vložil kod pro změnu uživatel v databázi
+    </p>
+</div>
